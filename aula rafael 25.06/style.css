@@ -1,0 +1,73 @@
+h1{ 
+    color: var(--brasil-amarelo);
+    font-size: 48px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    box-shadow: 0 0 10px var(--brasil-azul-escuro);
+    background-color: var(--brasil-azul-escuro);
+    padding: 20px;
+}
+
+h2{ 
+color: var(--brasil-verde);
+    font-size: 32px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    box-shadow: 0 0 10px var(--brasil-azul-escuro);
+    background-color: var(--brasil-amarelo-escuro);
+    padding: 20px;
+
+}
+
+.colecao{ 
+    background-color: #08913d;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.figurinha { 
+    width: 300px;
+    border-radius: 10px;
+}
+
+.figurinha:hover{
+    scale: 1.01
+}
+
+
+body{ 
+background-color: var(--brasil-amarelo-claro);
+}
+
+:root {
+  /* Cores principais */
+  --brasil-verde: #05742f;
+  --brasil-amarelo: #FFDF00;
+  --brasil-azul: #00256e;
+  --brasil-branco: #FFFFFF;
+
+  /* Tons auxiliares */
+  --brasil-verde-claro: #2DBE62;
+  --brasil-verde-escuro: #006B2D;
+
+  --brasil-amarelo-claro: #fae668;
+  --brasil-amarelo-escuro: #E5C700;
+
+  --brasil-azul-claro: #3b79ff;
+  --brasil-azul-escuro: #00184D;
+
+  /* Neutros */
+  --brasil-fundo: #F5F7F4;
+  --brasil-texto: #1F1F1F;
+  --brasil-borda: #D9D9D9;
+
+  /* Estados */
+  --success: #1E8E3E;
+  --warning: #F4B400;
+  --danger: #D93025;
+}
